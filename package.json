@@ -1,0 +1,48 @@
+{
+  "name": "mcp-probe",
+  "version": "0.1.0",
+  "description": "CLI linter, token-cost auditor, and live diagnostic probe for MCP servers (stdio, Streamable HTTP, SSE).",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "mcp-probe": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/idleremake/mcp-probe.git"
+  },
+  "homepage": "https://github.com/idleremake/mcp-probe#readme",
+  "bugs": {
+    "url": "https://github.com/idleremake/mcp-probe/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cli",
+    "linter",
+    "audit",
+    "tokens",
+    "sarif",
+    "stdio",
+    "sse",
+    "developer-tools"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test test/*.test.js",
+    "prepublishOnly": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}

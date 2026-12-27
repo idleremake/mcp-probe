@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "clean": {
+      "command": "node",
+      "args": ["test/fixtures/clean-stdio.mjs"]
+    }
+  }
+}
