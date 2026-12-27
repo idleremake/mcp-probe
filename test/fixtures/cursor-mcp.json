@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "clean": {
+      "command": "node",
+      "args": ["test/fixtures/clean-stdio.mjs"]
+    },
+    "buggy": {
+      "command": "node",
+      "args": ["test/fixtures/buggy-stdio.mjs"]
+    }
+  }
+}
